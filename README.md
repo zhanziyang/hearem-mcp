@@ -10,10 +10,17 @@
   </p>
 
   <p>
+    <a href="https://glama.ai/mcp/connectors/io.github.zhanziyang/hearem-mcp">
+      <img src="https://glama.ai/mcp/connectors/io.github.zhanziyang/hearem-mcp/badges/score.svg" alt="Hearem MCP connector on Glama" />
+    </a>
+  </p>
+
+  <p>
     <a href="https://hearem.cc/en/mcp/"><strong>Docs</strong></a> ·
     <a href="https://hearem.cc/en/">Website</a> ·
     <a href="https://hearem.cc/en/text-to-speech/">Free Web TTS</a> ·
     <a href="https://apps.apple.com/app/id6742120811">iOS &amp; iPadOS App</a> ·
+    <a href="https://glama.ai/mcp/connectors/io.github.zhanziyang/hearem-mcp">Glama</a> ·
     <a href="https://hearem.cc/en/materials/">Press Kit</a> ·
     <a href="./README.zh-CN.md">简体中文</a>
   </p>
