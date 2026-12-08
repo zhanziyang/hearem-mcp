@@ -95,6 +95,37 @@ Add to `~/.cursor/mcp.json` (or `.cursor/mcp.json` / `.vscode/mcp.json`):
 
 Click **Connect** next to `hearem` in MCP settings and complete OAuth sign-in.
 
+### Google Gemini CLI
+
+```bash
+gemini extensions install https://github.com/zhanziyang/hearem-mcp
+```
+
+Then authenticate when prompted to link your Hearem account over OAuth 2.1.
+
+### Google Antigravity
+
+Install directly as a plugin:
+
+```bash
+agy plugin install https://github.com/zhanziyang/hearem-mcp
+```
+
+Or add `"hearem": { "serverUrl": "https://mcp.hearem.cc/mcp" }` under `mcpServers` in `~/.gemini/config/mcp_config.json`, refresh MCP servers, and sign in via OAuth.
+
+### Google Gemini (Web Developer Mode)
+
+1. Open [gemini.google.com/devmode](https://gemini.google.com/devmode) (or **Settings → Gemini Apps Developer Mode**).
+2. Add a custom remote MCP server with endpoint `https://mcp.hearem.cc/mcp` and sign in via OAuth 2.1.
+
+---
+
+## Voice Providers
+
+Hearem MCP supports **6 voice engines** through a single account and allowance:
+- **Premium voice pool:** MiniMax, HeyGen, Gemini, Doubao, and your own saved cloned voices (including Qwen Singapore clones).
+- **Standard voice pool:** Azure and Qwen system voices.
+
 ---
 
 ## Interactive MCP Apps Audio Player

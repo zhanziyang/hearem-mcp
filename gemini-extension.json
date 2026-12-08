@@ -1,0 +1,11 @@
+{
+  "name": "hearem",
+  "version": "1.1.0",
+  "description": "Turn text and public web pages into natural AI speech across MiniMax, Azure, HeyGen, Gemini, Doubao, and Qwen voices with MP3 playback and download.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "hearem": {
+      "httpUrl": "https://mcp.hearem.cc/mcp"
+    }
+  }
+}

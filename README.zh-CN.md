@@ -81,6 +81,28 @@ codex mcp login hearem
 }
 ```
 
+### Google Gemini CLI
+```bash
+gemini extensions install https://github.com/zhanziyang/hearem-mcp
+```
+安装后按提示完成 OAuth 2.1 登录授权即可。
+
+### Google Antigravity
+直接安装插件：
+```bash
+agy plugin install https://github.com/zhanziyang/hearem-mcp
+```
+或在 `~/.gemini/config/mcp_config.json` 的 `mcpServers` 中添加 `"hearem": { "serverUrl": "https://mcp.hearem.cc/mcp" }`，刷新 MCP 列表并完成 OAuth 登录。
+
+### Google Gemini（网页版 Developer Mode）
+打开 [gemini.google.com/devmode](https://gemini.google.com/devmode)，添加远程 MCP 地址 `https://mcp.hearem.cc/mcp` 并通过 OAuth 2.1 登录授权。
+
+---
+
+## 支持的 6 大音色引擎
+- **高级音色额度**：MiniMax、HeyGen、Gemini、豆包（Doubao）及你的自有克隆音色（含 Qwen 新加坡克隆音色）。
+- **基础音色额度**：Azure 与通义千问（Qwen）系统音色。
+
 ---
 
 ## 对话内嵌播放器

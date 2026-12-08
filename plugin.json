@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "hearem",
+  "displayName": "Hearem",
+  "version": "1.1.0",
+  "description": "Turn text and public web pages into natural AI speech across 6 voice engines (MiniMax, Azure, HeyGen, Gemini, Doubao, Qwen) with an interactive waveform player and MP3 download.",
+  "logo": "assets/hearem-icon.png",
+  "suggestedPrompts": [
+    "Read this article aloud with Hearem: https://example.com",
+    "List available Gemini, Doubao, and Qwen voices in Hearem",
+    "Check my remaining Hearem voice allowance"
+  ],
+  "category": "Audio & Media",
+  "keywords": [
+    "tts",
+    "text-to-speech",
+    "ai-voice",
+    "audio",
+    "podcast",
+    "mcp",
+    "hearem"
+  ],
+  "author": {
+    "name": "Hearem",
+    "email": "support@sharcotech.org",
+    "url": "https://hearem.cc"
+  },
+  "homepage": "https://hearem.cc/en/mcp/",
+  "repository": "https://github.com/zhanziyang/hearem-mcp",
+  "license": "MIT"
+}
