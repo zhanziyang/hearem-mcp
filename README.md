@@ -26,6 +26,8 @@
   </p>
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zhanziyang-hearem-mcp-a818d291/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zhanziyang-hearem-mcp-a818d291)
+
 <p align="center">
   <img src="assets/hero-mcp-en.png" alt="Hearem MCP embedded audio player inside Claude and ChatGPT" width="820" />
 </p>
